@@ -1,0 +1,8 @@
+## Interface: 11508
+## Title: Hunter Rotation Tracker
+## Notes: Shows optimal rotation based on current haste for Beast Mastery and Survival hunters (TBC Ready)
+## Author: perryspy
+## Version: 1.2.0
+## SavedVariables: HunterRotationTrackerDB
+
+Core.lua

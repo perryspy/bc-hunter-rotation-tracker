@@ -1,0 +1,40 @@
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-*
+
+# WoW SavedVariables (user-specific, don't commit)
+*.lua.bak
+WTF/
+
+# Backup files
+*.bak
+*.tmp
+*.old
+
+# Logs
+*.log
+
+# Packaged releases
+*.zip
+releases/
+
+# Development/testing
+test/
+debug/
+scratch/
