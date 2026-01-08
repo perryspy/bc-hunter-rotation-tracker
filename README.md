@@ -42,8 +42,8 @@ Based on extensive theorycrafting from the hunter community:
 
 ### From Source
 ```bash
-git clone https://github.com/perryspy/bc-hunter-rotation.git
-cd bc-hunter-rotation
+git clone https://github.com/perryspy/bc-hunter-rotation-tracker.git
+cd bc-hunter-rotation-tracker
 # Copy HunterRotationTracker folder to your AddOns directory
 ```
 
